@@ -1,0 +1,148 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* BOX PRINCIPALE */
+.login-box {
+    background: white;
+    border-radius: 16px;
+    padding: 40px;
+    width: 450px;
+    max-width: 95%;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* LOGO + TITRE EN HAUT */
+.login-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;   
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.logo-icon {
+    width: 50px;
+    height: 50px;
+    background: rgb(98, 43, 247);
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   
+}
+
+.logo-icon svg {
+    width: 24px;
+    height: 24px;
+    stroke: white;
+    fill: none;
+    stroke-width: 2.5;
+}
+
+.login-logo h1 {
+    font-size: 32px;
+    color: rgb(98, 43, 247);
+    margin: 0;
+}
+
+.login-logo p {
+    font-size: 13px;
+    color: #888;
+}
+
+/* FORMULAIRE */
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-size: 14px;
+    margin-bottom: 6px;
+    color: #333;
+}
+
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 15px;
+}
+
+/* ROLES */
+.role-group {
+    margin-bottom: 15px;
+}
+
+.role-options {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* BOUTON */
+.btn-login {
+    width: 100%;
+    padding: 14px;
+    background: rgb(98, 43, 247);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.btn-login:hover {
+    background: rgb(80, 35, 200);
+}
+
+/* ERREUR */
+.error-msg {
+    display: none;
+    color: red;
+    margin-bottom: 10px;
+}
+
+/* RETOUR ACCUEIL EN BAS */
+.back-link {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    color: #888;
+    text-decoration: none;
+}
+
+.back-link:hover {
+    color: rgb(98, 43, 247);
+}
+.links-bottom {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 15px;
+}
+
+.links-bottom a {
+    color: #888;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.links-bottom a:hover {
+    color: rgb(98, 43, 247);
+}

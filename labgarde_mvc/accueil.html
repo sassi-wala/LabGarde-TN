@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <title>LabGarde TN</title>
+    <link
+      rel="stylesheet"
+      href="public/css/accueil.css"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <!-- NAVBAR -->
+      <nav>
+        <div class="logo">
+          <div class="logo-icon">
+            <svg viewBox="0 0 24 24">
+              <polyline points="22 12 18 12 15 21 9 3 6 12 2 12" />
+            </svg>
+          </div>
+          <h2>LabGarde TN</h2>
+        </div>
+        <a href="views/auth/login.php" type="button" class="btn">Se connecter</a>
+      </nav>
+
+      <!-- HERO -->
+      <section class="hero">
+        <p class="badge">
+          <span>Solution complète</span> de gestion des gardes
+        </p>
+        <h1>
+          Gestion simplifiée des <br />
+          <span>gardes de laboratoire</span>
+        </h1>
+        <p class="text">
+          LabGarde TN révolutionne la gestion des gardes pour les
+          <br />
+          laboratoires d'urgence en Tunisie. Automatisez vos plannings, <br />
+          gérez les remplacements et récompensez votre équipe.
+        </p>
+        <div>
+          <a href="views/auth/login.php" class="btn-main">Se connecter</a>
+          <a href="#fonctionalite" class="btn-second"
+            >Découvrir les fonctionnalités</a
+          >
+        </div>
+        <div class="stats">
+          <div>
+            <h3>98%</h3>
+            <p>Couverture</p>
+          </div>
+          <div>
+            <h3>3x</h3>
+            <p>Rapide</p>
+          </div>
+          <div>
+            <h3>50+</h3>
+            <p>Labos</p>
+          </div>
+          <div>
+            <h3>ODD #3</h3>
+            <p>Santé</p>
+          </div>
+        </div>
+      </section>
+
+      <!-- FEATURES (avec barre de recherche) -->
+      <section class="features" id="fonctionalite">
+        <h2>Fonctionnalités</h2>
+        <p>
+          <span>Tout ce dont vous avez besoin</span> <br /><br />
+          Une plateforme complète pour gérer efficacement votre équipe de
+          laboratoire
+        </p>
+
+        <!-- Barre de recherche -->
+        <div class="search-bar">
+          <input
+            type="text"
+            id="featureSearch"
+            placeholder="Rechercher une fonctionnalité..."
+          />
+          <svg class="search-icon" viewBox="0 0 24 24">
+            <circle
+              cx="10.5"
+              cy="10.5"
+              r="6.5"
+              stroke="currentColor"
+              fill="none"
+              stroke-width="2"
+            />
+            <line
+              x1="15.5"
+              y1="15.5"
+              x2="21"
+              y2="21"
+              stroke="currentColor"
+              stroke-width="2"
+            />
+          </svg>
+        </div>
+
+        <div class="cards" id="cardsContainer">
+          <div class="card">
+            <h3>Planning automatisé</h3>
+            <p>
+              Génération automatique des plannings de garde : nuit, week-end,
+              jours fériés. Visualisation claire pour chaque technicien ou
+              biologiste.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Gestion des remplacements</h3>
+            <p>
+              Système intelligent de remplacement avec suggestions IA basées sur
+              la disponibilité, la spécialité et la charge de travail.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Récompenses</h3>
+            <p>
+              Suivi des points bonus et système de récompenses motivant. Niveaux
+              Bronze, Argent, Or et Platine pour valoriser l'engagement.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Gestion des congés</h3>
+            <p>
+              Demandes de congé en ligne avec validation par le chef de service.
+              Mise à jour automatique du planning pour éviter tout manque de
+              personnel.
+            </p>
+          </div>
+          <div class="card">
+            <h3>Statistiques détaillées</h3>
+            <p>
+              Tableau de bord pour le chef et l'administrateur : gardes
+              effectuées, alertes surcharge
+            </p>
+          </div>
+          <div class="card">
+            <h3>Sécurité</h3>
+            <p>
+              Authentification sécurisée, gestion des rôles et accès
+              différenciés pour le personnel, le chef de service et
+              l'administrateur.
+            </p>
+          </div>
+        </div>
+        <div id="noResults" class="no-results">
+          Aucune fonctionnalité trouvée.
+        </div>
+      </section>
+
+      <!-- HOW -->
+      <section class="how">
+        <h2>Simple et efficace</h2>
+        <div class="steps">
+          <div class="step">
+            <span>1</span> Connexion <br />
+            <p>
+              Connectez-vous avec votre compte selon votre rôle : technicien,
+              biologiste ou chef de service.
+            </p>
+          </div>
+          <div class="step">
+            <span>2</span> Planning <br />
+            <p>
+              Consultez vos gardes à venir : nuit, week-end, jours fériés. Tout
+              est organisé pour vous.
+            </p>
+          </div>
+          <div class="step">
+            <span>3</span> Congé <br />
+            <p>
+              Soumettez vos demandes de congé. L'IA propose le meilleur
+              remplaçant en cas d'absence.
+            </p>
+          </div>
+          <div class="step">
+            <span>4</span> Récompenses <br />
+            <p>
+              Gagnez des points pour chaque garde effectuée et échangez-les
+              contre des avantages.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA -->
+      <section class="cta">
+        <h2>Prêt à optimiser vos gardes ?</h2>
+        <p>Rejoignez LabGarde TN</p>
+      </section>
+
+      <!-- FOOTER -->
+      <footer>
+        <p>
+          LabGarde TN - Projet intégré 2BIS · ESEN La Manouba 2025/2026 · ODD #3
+          Santé & Bien-être
+        </p>
+      </footer>
+    </div>
+
+    <!-- Script de filtrage -->
+    <script>
+      document.addEventListener("DOMContentLoaded", function () {
+        const searchInput = document.getElementById("featureSearch");
+        const cards = document.querySelectorAll("#cardsContainer .card");
+        const noResults = document.getElementById("noResults");
+
+        if (searchInput) {
+          searchInput.addEventListener("input", function () {
+            const searchTerm = this.value.toLowerCase().trim();
+            let visibleCount = 0;
+
+            cards.forEach((card) => {
+              const title =
+                card.querySelector("h3")?.innerText.toLowerCase() || "";
+              const desc =
+                card.querySelector("p")?.innerText.toLowerCase() || "";
+              if (
+                searchTerm === "" ||
+                title.includes(searchTerm) ||
+                desc.includes(searchTerm)
+              ) {
+                card.style.display = "block";
+                visibleCount++;
+              } else {
+                card.style.display = "none";
+              }
+            });
+
+            if (noResults) {
+              noResults.style.display =
+                visibleCount === 0 && searchTerm !== "" ? "block" : "none";
+            }
+          });
+        }
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,37 @@
+﻿<Window x:Class="LabGardeAdmin.Views.GestionUtilisateursWindow"
+        Title="Gestion des utilisateurs" Height="550" Width="900" 
+        WindowStartupLocation="CenterOwner">
+    <Grid Margin="15">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+            <TextBox Name="txtSearch" Width="250" TextChanged="TxtSearch_TextChanged"/>
+            <Button Content="Rechercher" Margin="5,0" Click="BtnSearch_Click"/>
+            <Button Content="Nouvel utilisateur" Margin="5,0" Click="BtnAjouter_Click"/>
+        </StackPanel>
+
+        <DataGrid Grid.Row="1" Name="dgUtilisateurs" AutoGenerateColumns="False" SelectionChanged="DgUtilisateurs_SelectionChanged">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="CIN" Binding="{Binding Cin}" Width="80"/>
+                <DataGridTextColumn Header="Nom" Binding="{Binding Nom}" Width="100"/>
+                <DataGridTextColumn Header="Prénom" Binding="{Binding Prenom}" Width="100"/>
+                <DataGridTextColumn Header="Email" Binding="{Binding Email}" Width="180"/>
+                <DataGridTextColumn Header="Rôle" Binding="{Binding Role}" Width="80"/>
+                <DataGridTextColumn Header="Spécialité" Binding="{Binding Specialite}" Width="120"/>
+                <DataGridTextColumn Header="Actif" Binding="{Binding Actif}" Width="60"/>
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Center" Margin="10">
+            <Button Name="btnModifier" Content="Modifier" Width="80" Margin="5" IsEnabled="False" Click="BtnModifier_Click"/>
+            <Button Name="btnSupprimer" Content="Supprimer" Width="80" Margin="5" IsEnabled="False" Click="BtnSupprimer_Click"/>
+        </StackPanel>
+
+        <TextBlock Grid.Row="3" Name="txtMessage" Foreground="Green" HorizontalAlignment="Center"/>
+    </Grid>
+</Window>   

@@ -1,0 +1,36 @@
+﻿<Window x:Class="LabGardeAdmin.Views.GestionCongesWindow"
+        Title="Demandes de congé" Height="500" Width="800" WindowStartupLocation="CenterOwner">
+    <Grid Margin="15">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+            <ComboBox Name="cboStatut" Width="150" SelectedIndex="0" SelectionChanged="CboStatut_SelectionChanged">
+                <ComboBoxItem Content="Tous"/>
+                <ComboBoxItem Content="En attente"/>
+                <ComboBoxItem Content="Approuvé"/>
+                <ComboBoxItem Content="Refusé"/>
+            </ComboBox>
+        </StackPanel>
+
+        <DataGrid Grid.Row="1" Name="dgConges" AutoGenerateColumns="False" IsReadOnly="True">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Employé" Binding="{Binding UtilisateurNom}" Width="150"/>
+                <DataGridTextColumn Header="Type" Binding="{Binding TypeConge}" Width="100"/>
+                <DataGridTextColumn Header="Début" Binding="{Binding DateDebut,StringFormat='dd/MM/yyyy'}" Width="100"/>
+                <DataGridTextColumn Header="Fin" Binding="{Binding DateFin,StringFormat='dd/MM/yyyy'}" Width="100"/>
+                <DataGridTextColumn Header="Motif" Binding="{Binding Motif}" Width="*"/>
+                <DataGridTextColumn Header="Statut" Binding="{Binding Statut}" Width="100"/>
+                <DataGridTextColumn Header="Date demande" Binding="{Binding DateDemande,StringFormat='dd/MM/yyyy'}" Width="100"/>
+            </DataGrid.Columns>
+        </DataGrid>
+
+        <StackPanel Grid.Row="2" Orientation="Horizontal" HorizontalAlignment="Center" Margin="10">
+            <Button Content="Approuver" Width="100" Margin="5" Click="BtnApprouver_Click"/>
+            <Button Content="Refuser" Width="100" Margin="5" Click="BtnRefuser_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

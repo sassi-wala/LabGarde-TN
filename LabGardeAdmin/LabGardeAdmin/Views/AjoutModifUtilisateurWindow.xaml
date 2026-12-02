@@ -1,0 +1,57 @@
+﻿<Window x:Class="LabGardeAdmin.Views.AjoutModifUtilisateurWindow"
+        Title="Ajouter / Modifier utilisateur" Height="500" Width="500" 
+        WindowStartupLocation="CenterOwner" ResizeMode="NoResize">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="100"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <TextBlock Grid.Row="0" Grid.Column="0" Text="CIN :" Margin="0,5"/>
+        <TextBox Grid.Row="0" Grid.Column="1" Name="txtCin" Margin="0,5"/>
+
+        <TextBlock Grid.Row="1" Grid.Column="0" Text="Nom :" Margin="0,5"/>
+        <TextBox Grid.Row="1" Grid.Column="1" Name="txtNom" Margin="0,5"/>
+
+        <TextBlock Grid.Row="2" Grid.Column="0" Text="Prénom :" Margin="0,5"/>
+        <TextBox Grid.Row="2" Grid.Column="1" Name="txtPrenom" Margin="0,5"/>
+
+        <TextBlock Grid.Row="3" Grid.Column="0" Text="Email :" Margin="0,5"/>
+        <TextBox Grid.Row="3" Grid.Column="1" Name="txtEmail" Margin="0,5"/>
+
+        <TextBlock Grid.Row="4" Grid.Column="0" Text="Mot de passe :" Margin="0,5"/>
+        <PasswordBox Grid.Row="4" Grid.Column="1" Name="txtMdp" Margin="0,5"/>
+
+        <TextBlock Grid.Row="5" Grid.Column="0" Text="Rôle :" Margin="0,5"/>
+        <ComboBox Grid.Row="5" Grid.Column="1" Name="cboRole" Margin="0,5" SelectedIndex="0">
+            <ComboBoxItem Content="technicien"/>
+            <ComboBoxItem Content="biologiste"/>
+            <ComboBoxItem Content="chef"/>
+            <ComboBoxItem Content="admin"/>
+        </ComboBox>
+
+        <TextBlock Grid.Row="6" Grid.Column="0" Text="Téléphone :" Margin="0,5"/>
+        <TextBox Grid.Row="6" Grid.Column="1" Name="txtTelephone" Margin="0,5"/>
+
+        <TextBlock Grid.Row="7" Grid.Column="0" Text="Spécialité :" Margin="0,5"/>
+        <TextBox Grid.Row="7" Grid.Column="1" Name="txtSpecialite" Margin="0,5"/>
+
+        <CheckBox Grid.Row="8" Grid.Column="1" Name="chkActif" Content="Actif" Margin="0,10"/>
+
+        <StackPanel Grid.Row="9" Grid.ColumnSpan="2" Orientation="Horizontal" HorizontalAlignment="Center" Margin="10">
+            <Button Content="OK" Width="80" Margin="5" Click="BtnOk_Click"/>
+            <Button Content="Annuler" Width="80" Margin="5" Click="BtnAnnuler_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>
